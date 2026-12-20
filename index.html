@@ -686,7 +686,7 @@ html.nomed :is(#flowMini,#sleepRef,#islandWarn){display:none!important}
 #aiFold>summary{cursor:pointer;font-weight:650}#aiFold[open]>summary{margin-bottom:12px}
 #evBrief{margin-top:14px}
 html.nomed #nav button{flex:1 1 0}
-</style></head><body><main><header><div><b>FOCUS / 04.1</b><div class="muted">능동형 학습 매니저</div></div><div class="row headActions"><button id="voice">음성 켜기</button><button id="loadDemo">예시 데이터 추가</button></div></header><div id="island"><button type="button" id="islandBtn" aria-expanded="false" aria-controls="islandPanel"><span id="flowMini"></span><b id="islandWarn" title="확인할 복용·처방 알림이 있어">⚠</b><span id="level"></span><span id="gauge" role="meter" aria-label="지원 강도" aria-valuemin="1" aria-valuemax="3"></span></button><div id="islandPanel" hidden><button type="button" id="islandClose" aria-label="패널 접기"></button><b>지원 강도</b> <small id="leveldesc"></small><div class="segments" id="supportPick" role="group" aria-label="지원 강도"><button type="button" data-level="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4l1.8 5.2L18 11l-5.2 1.8L11 18l-1.8-5.2L4 11l5.2-1.8zM19 3v4M17 5h4"/></svg>자동</button><button type="button" data-level="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/></svg>요청할 때만</button><button type="button" data-level="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M13 9l3 3-3 3"/></svg>한 행동씩</button><button type="button" data-level="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14h6v6M20 10h-6V4M10 14l-6 6M14 10l6-6"/></svg>더 작게</button></div><small id="score"></small><p id="sleepRef" hidden></p><section id="medBrief"><button id="mjSummary" class="mj-link" title="복용 기록 보기"></button><button id="mjQuick">＋ 복용 기록</button><button id="mjStrip" title="오늘의 복용 그래프 보기"></button><button id="riseBrief" title="복용 기록 보기" hidden></button><button id="rxBrief" title="처방 · 내원 관리 보기" hidden></button></section></div></div><nav id="nav"><button data-tab="todayView" class="active"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>오늘</button><button data-tab="calendar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>달력</button><button data-tab="plans"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C10 4.5 7 4 3 4.5v14c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5v-14c-4-.5-7 0-9 1.5zM12 6v14"/></svg>학습 계획</button><button data-tab="events"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>일정</button><button id="mjTab" data-tab="meds"><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(45 12 12)"><rect x="7.5" y="2.5" width="9" height="19" rx="4.5"/><path d="M7.5 12h9"/></g></svg>복용 기록</button><button id="ciTab" data-tab="medInfo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg>설정</button></nav><button type="button" id="dayBar" title="오늘 탭 열기"></button>
+</style></head><body><main><header><div><b>FOCUS / 04.2</b><div class="muted">능동형 학습 매니저</div></div><div class="row headActions"><button id="voice">음성 켜기</button><button id="loadDemo">예시 데이터 추가</button></div></header><div id="island"><button type="button" id="islandBtn" aria-expanded="false" aria-controls="islandPanel"><span id="flowMini"></span><b id="islandWarn" title="확인할 복용·처방 알림이 있어">⚠</b><span id="level"></span><span id="gauge" role="meter" aria-label="지원 강도" aria-valuemin="1" aria-valuemax="3"></span></button><div id="islandPanel" hidden><button type="button" id="islandClose" aria-label="패널 접기"></button><b>지원 강도</b> <small id="leveldesc"></small><div class="segments" id="supportPick" role="group" aria-label="지원 강도"><button type="button" data-level="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4l1.8 5.2L18 11l-5.2 1.8L11 18l-1.8-5.2L4 11l5.2-1.8zM19 3v4M17 5h4"/></svg>자동</button><button type="button" data-level="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/></svg>요청할 때만</button><button type="button" data-level="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M13 9l3 3-3 3"/></svg>한 행동씩</button><button type="button" data-level="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14h6v6M20 10h-6V4M10 14l-6 6M14 10l6-6"/></svg>더 작게</button></div><small id="score"></small><p id="sleepRef" hidden></p><section id="medBrief"><button id="mjSummary" class="mj-link" title="복용 기록 보기"></button><button id="mjQuick">＋ 복용 기록</button><button id="mjStrip" title="오늘의 복용 그래프 보기"></button><button id="riseBrief" title="복용 기록 보기" hidden></button><button id="rxBrief" title="처방 · 내원 관리 보기" hidden></button></section></div></div><nav id="nav"><button data-tab="todayView" class="active"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>오늘</button><button data-tab="calendar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>달력</button><button data-tab="plans"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C10 4.5 7 4 3 4.5v14c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5v-14c-4-.5-7 0-9 1.5zM12 6v14"/></svg>학습 계획</button><button data-tab="events"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>일정</button><button id="mjTab" data-tab="meds"><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(45 12 12)"><rect x="7.5" y="2.5" width="9" height="19" rx="4.5"/><path d="M7.5 12h9"/></g></svg>복용 기록</button><button id="ciTab" data-tab="medInfo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg>설정</button></nav><button type="button" id="dayBar" title="오늘 탭 열기"></button>
 <div id="meds" class="hidden mj">
  <section>
   <div class="line"><h2>처방 · 내원 관리</h2><button type="button" id="rxAdd" class="primary">＋ 처방 기록</button></div>
@@ -1396,6 +1396,27 @@ const journal=(()=>{
    if(!Array.isArray(arr)||arr.some(r=>!r||typeof r.drug!=='string'||typeof r.dose!=='string'||typeof r.note!=='string'||!Number.isFinite(r.at)||!Array.isArray(r.points)||r.points.some(p=>!Number.isFinite(p.at)||!Number.isInteger(p.score)||p.score<1||p.score>5||typeof p.note!=='string')||(r.band&&(!Array.isArray(r.band)||r.band.length!==4||!r.band.every((v,i)=>Number.isInteger(v)&&v>=0&&v<=1440&&(!i||v>r.band[i-1]))))))throw Error();
    records=arr.sort((a,b)=>b.at-a.at);failed=false;
   }catch{failed=true;records=[]}
+  if(!failed)onePerDay();
+ }
+ // 하루에 복용 기록은 하나. 가장 나중에 만든 기록(id 앞부분이 만든 시각)을 남기고 체감·메모·구간은 합쳐.
+ // 빠진 기록은 이 기기의 focus-medication-removed-v1 에 그대로 보관해.
+ function onePerDay(){
+  const kept=new Map(),removed=[];
+  for(const r of records.slice().sort((a,b)=>String(b.id).localeCompare(String(a.id)))){
+   const k=kept.get(day(r.at));
+   if(!k){kept.set(day(r.at),{...r,points:r.points.slice()});continue}
+   removed.push(r);
+   k.points.push(...r.points.filter(p=>!k.points.some(q=>q.at===p.at)));
+   k.note=k.note||r.note;k.band=k.band||r.band;
+  }
+  if(!removed.length)return;
+  const next=[...kept.values()].sort((a,b)=>b.at-a.at);
+  try{
+   const backup='focus-medication-removed-v1',old=JSON.parse(localStorage.getItem(backup)||'[]');
+   localStorage.setItem(backup,JSON.stringify([...old.filter(o=>!removed.some(r=>r.id===o.id)),...removed]));
+   const json=JSON.stringify(next);localStorage.setItem(key,json);raw=json;
+  }catch{return}
+  records=next;
  }
  function commit(next,selection,d){
   if(failed)return error('브라우저 저장소를 읽지 못했어. 저장 권한을 확인해 줘.');
@@ -1936,6 +1957,8 @@ const journal=(()=>{
  }
  const noteField=(placeholder,v='')=>'<label>메모 (선택)<textarea id="mjNote" maxlength="400" placeholder="'+placeholder+'">'+esc(v)+'</textarea></label>';
  function doseForm(d,r=null){
+  // 그날 기록이 이미 있으면 새로 만들지 않고 그 기록을 고쳐.
+  r=r||byDay(d)[0]||null;
   const saved=r?doseOf(r):prefs.counts;
   let counts=saved?saved.slice():r?.synced?cleanCounts(prefs.counts):cleanCounts(),isConcerta=!r||!!saved||!!r.synced;
   const recent=[];
@@ -1976,7 +1999,7 @@ const journal=(()=>{
    if(at===null)return;
    if(isConcerta&&!total(counts))return error('복용한 콘서타 함량을 선택해 줘.');
    if(!entry.drug)return error('약 이름을 입력해 줘.');
-   if(records.some(v=>v.id!==r?.id&&v.at===at&&matches(v,entry)))return error('같은 약과 용량이 이 시각에 이미 기록돼 있어.');
+   if(records.some(v=>v.id!==r?.id&&day(v.at)===day(at)))return error('그 날짜에는 이미 복용 기록이 있어. 하루에 한 번만 남길 수 있으니 그 기록을 수정해 줘.');
    if(r?.points.some(p=>p.at<at))return error('복용 시각보다 이른 체감 기록이 있어. 체감 시각을 먼저 확인해 줘.');
    const same=r&&matches(r,entry);
    const band=same?r.band:r?null:records.find(v=>matches(v,entry))?.band||null;
